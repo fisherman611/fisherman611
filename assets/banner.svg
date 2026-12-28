@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">Luong Huu Thanh, AI Engineer and NLP Researcher</title>
+  <desc id="d">Colorful banner with a small knowledge graph and the Cypher pattern it matches</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b1d8f"/><stop offset=".5" stop-color="#a21caf"/><stop offset="1" stop-color="#e11d62"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="1200" height="340" rx="24"/></clipPath>
+  </defs>
+  <style>
+    text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#fff}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .flow{stroke-dasharray:7 9;animation:f 1.6s linear infinite}
+    @keyframes f{to{stroke-dashoffset:-32}}
+    @media (prefers-reduced-motion:reduce){.flow{animation:none}}
+  </style>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <text x="56" y="132" font-size="76" font-weight="800" letter-spacing="-1.5">Luong Huu Thanh</text>
+    <text x="60" y="186" font-size="33" font-weight="600" style="fill:#fde68a">AI Engineer · NLP Researcher</text>
+    <text x="60" y="230" font-size="26">Data Science &amp; AI, HUST</text>
+    <text class="mono" x="60" y="288" font-size="23" style="fill:#a5f3fc">(:Question)-[:TRANSLATES_TO]-&gt;(:Query)</text>
+    <g fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="3">
+      <path class="flow" d="M812 170 942 82"/><path class="flow" d="M812 170 942 262"/>
+      <path class="flow" d="M942 82 1092 150"/><path class="flow" d="M942 262 1092 150"/><path class="flow" d="M942 82V262"/>
+    </g>
+    <g text-anchor="middle" font-size="21" font-weight="700">
+      <circle cx="812" cy="170" r="46" fill="#fbbf24"/><text x="812" y="177" style="fill:#3b1d1d">LLM</text>
+      <circle cx="942" cy="82" r="50" fill="#22d3ee"/><text x="942" y="89" style="fill:#0c2f3a">Agents</text>
+      <circle cx="942" cy="262" r="50" fill="#a3e635"/><text x="942" y="269" style="fill:#1e3207">Distill</text>
+      <circle cx="1092" cy="150" r="56" fill="#fff"/><text x="1092" y="157" style="fill:#86198f">Graph</text>
+    </g>
+  </g>
+</svg>
