@@ -75,12 +75,3 @@ I'm an AI Engineer at **VinFast (VinGroup)** and a student researcher at **Dream
 **Hanoi University of Science and Technology**, BSc in Data Science and Artificial Intelligence, Sep 2022 – Aug 2026 · CPA 3.7/4
 
 **Bien Hoa Gifted High School**, specialized Maths class, Aug 2019 – Jul 2022 · Provincial team, Vietnam Mathematical Olympiad 2022
-
-## 📈 GitHub stats
-
-<div align="center">
-
-![Thanh's GitHub stats](https://github-readme-stats.vercel.app/api?username=fisherman611&show_icons=true&theme=radical)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fisherman611&layout=compact&theme=radical)
-
-</div>
