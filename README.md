@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Luong Huu Thanh, AI Engineer and NLP Researcher" width="100%">
+<img src="assets/header.svg" alt="Luong Huu Thanh, AI Engineer and NLP Researcher" width="100%">
 
 [![Email](https://img.shields.io/badge/Email-1F4E79?style=flat-square&logo=gmail&logoColor=white)](mailto:thanhhuuluong11@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1F4E79?style=flat-square)](https://www.linkedin.com/in/h%E1%BB%AFu-th%C3%A0nh-l%C6%B0%C6%A1ng-1a92a7322/)
