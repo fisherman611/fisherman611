@@ -72,6 +72,6 @@ I'm an AI Engineer at **VinFast (VinGroup)** and a student researcher at **Dream
 
 ## 🎓 Education
 
-**Hanoi University of Science and Technology**, BSc in Data Science and Artificial Intelligence, Sep 2022 – Aug 2026 · CPA 3.7/4
+**Hanoi University of Science and Technology**, BSc in Data Science and Artificial Intelligence, Sep 2022 – Aug 2026
 
 **Bien Hoa Gifted High School**, specialized Maths class, Aug 2019 – Jul 2022 · Provincial team, Vietnam Mathematical Olympiad 2022
