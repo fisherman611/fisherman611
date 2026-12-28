@@ -1,34 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="t">
   <title id="t">Luong Huu Thanh, AI Engineer and NLP Researcher</title>
-  <desc id="d">Colorful banner with a small knowledge graph and the Cypher pattern it matches</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#3b1d8f"/><stop offset=".5" stop-color="#a21caf"/><stop offset="1" stop-color="#e11d62"/>
-    </linearGradient>
-    <clipPath id="r"><rect width="1200" height="340" rx="24"/></clipPath>
-  </defs>
-  <style>
-    text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#fff}
-    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-    .flow{stroke-dasharray:7 9;animation:f 1.6s linear infinite}
-    @keyframes f{to{stroke-dashoffset:-32}}
-    @media (prefers-reduced-motion:reduce){.flow{animation:none}}
-  </style>
-  <g clip-path="url(#r)">
-    <rect width="1200" height="340" fill="url(#bg)"/>
-    <text x="56" y="132" font-size="76" font-weight="800" letter-spacing="-1.5">Luong Huu Thanh</text>
-    <text x="60" y="186" font-size="33" font-weight="600" style="fill:#fde68a">AI Engineer · NLP Researcher</text>
-    <text x="60" y="230" font-size="26">Data Science &amp; AI, HUST</text>
-    <text class="mono" x="60" y="288" font-size="23" style="fill:#a5f3fc">(:Question)-[:TRANSLATES_TO]-&gt;(:Query)</text>
-    <g fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="3">
-      <path class="flow" d="M812 170 942 82"/><path class="flow" d="M812 170 942 262"/>
-      <path class="flow" d="M942 82 1092 150"/><path class="flow" d="M942 262 1092 150"/><path class="flow" d="M942 82V262"/>
-    </g>
-    <g text-anchor="middle" font-size="21" font-weight="700">
-      <circle cx="812" cy="170" r="46" fill="#fbbf24"/><text x="812" y="177" style="fill:#3b1d1d">LLM</text>
-      <circle cx="942" cy="82" r="50" fill="#22d3ee"/><text x="942" y="89" style="fill:#0c2f3a">Agents</text>
-      <circle cx="942" cy="262" r="50" fill="#a3e635"/><text x="942" y="269" style="fill:#1e3207">Distill</text>
-      <circle cx="1092" cy="150" r="56" fill="#fff"/><text x="1092" y="157" style="fill:#86198f">Graph</text>
-    </g>
-  </g>
+  <style>text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}</style>
+  <rect width="1200" height="260" rx="12" fill="#14263f"/>
+  <text x="56" y="116" font-size="68" font-weight="700" letter-spacing="-1" fill="#fff">Luong Huu Thanh</text>
+  <text x="59" y="168" font-size="31" font-weight="600" fill="#8fc1f0">AI Engineer · NLP Researcher</text>
+  <text x="59" y="210" font-size="25" fill="#c9d5e3">Data Science &amp; AI, HUST</text>
+  <g fill="none" stroke="#4d6b8f" stroke-width="2"><path d="M850 136 950 66 1080 112 1010 200 850 136M950 66 1010 200"/></g>
+  <g fill="#14263f" stroke="#8fc1f0" stroke-width="3"><circle cx="850" cy="136" r="15"/><circle cx="950" cy="66" r="19"/><circle cx="1010" cy="200" r="17"/></g>
+  <circle cx="1080" cy="112" r="23" fill="#8fc1f0"/>
 </svg>
