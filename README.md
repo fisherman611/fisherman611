@@ -5,12 +5,12 @@
 **AI Engineer at VinFast · NLP Researcher**<br>
 I make language models smaller, faster and better at querying structured data.
 
-[![Email](https://img.shields.io/badge/Email-1F4E79?style=flat-square&logo=gmail&logoColor=white)](mailto:thanhhuuluong11@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1F4E79?style=flat-square)](https://www.linkedin.com/in/h%E1%BB%AFu-th%C3%A0nh-l%C6%B0%C6%A1ng-1a92a7322/)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1F4E79?style=flat-square&logo=huggingface&logoColor=white)](https://huggingface.co/fisherman611)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:thanhhuuluong11@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/h%E1%BB%AFu-th%C3%A0nh-l%C6%B0%C6%A1ng-1a92a7322/)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/fisherman611)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg"><img src="assets/graph-light.svg" width="410" alt="Knowledge graph of my work, research, education and publications"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/shell-dark.svg"><img src="assets/shell-light.svg" width="410" alt="Cypher query result: AI Engineer at VinFast, researcher at DreamAI Team, focused on knowledge distillation, quantization and LLM agents"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/graph-dark.svg"><img src="assets/cards/graph-light.svg" width="410" alt="Knowledge graph of my work, research, education and publications"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/shell-dark.svg"><img src="assets/cards/shell-light.svg" width="410" alt="Cypher query result: AI Engineer at VinFast, researcher at DreamAI Team, focused on knowledge distillation, quantization and LLM agents"></picture>
 
 </div>
 
@@ -24,10 +24,10 @@ I make language models smaller, faster and better at querying structured data.
 
 <div align="center">
 
-<a href="https://github.com/fisherman611/CoA-Cypher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coa-cypher-dark.svg"><img src="assets/coa-cypher-light.svg" width="410" alt="CoA-Cypher: five LLM agents that turn questions into Cypher queries"></picture></a>
-<a href="https://github.com/fisherman611/lifemate-voice-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lifemate-dark.svg"><img src="assets/lifemate-light.svg" width="410" alt="LifeMate: offline Vietnamese voice assistant with tool calling"></picture></a>
-<a href="https://github.com/fisherman611/hotel-reviews-summarization"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hotel-reviews-dark.svg"><img src="assets/hotel-reviews-light.svg" width="410" alt="Hotel Review Summarization across six aspects"></picture></a>
-<a href="https://github.com/fisherman611/vietnamese-legal-chatbot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/legal-chatbot-dark.svg"><img src="assets/legal-chatbot-light.svg" width="410" alt="Vietnamese Legal Chatbot with hybrid search and reranking"></picture></a>
+<a href="https://github.com/fisherman611/CoA-Cypher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/coa-cypher-dark.svg"><img src="assets/cards/coa-cypher-light.svg" width="410" alt="CoA-Cypher: five LLM agents that turn questions into Cypher queries"></picture></a>
+<a href="https://github.com/fisherman611/lifemate-voice-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/lifemate-dark.svg"><img src="assets/cards/lifemate-light.svg" width="410" alt="LifeMate: offline Vietnamese voice assistant with tool calling"></picture></a>
+<a href="https://github.com/fisherman611/hotel-reviews-summarization"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/hotel-reviews-dark.svg"><img src="assets/cards/hotel-reviews-light.svg" width="410" alt="Hotel Review Summarization across six aspects"></picture></a>
+<a href="https://github.com/fisherman611/vietnamese-legal-chatbot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/legal-chatbot-dark.svg"><img src="assets/cards/legal-chatbot-light.svg" width="410" alt="Vietnamese Legal Chatbot with hybrid search and reranking"></picture></a>
 
 </div>
 
