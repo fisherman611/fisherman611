@@ -1,16 +1,37 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Luong Huu Thanh, AI Engineer and NLP Researcher" width="100%">
+# Luong Huu Thanh
+
+**AI Engineer at VinFast · NLP Researcher**<br>
+I make language models smaller, faster and better at querying structured data.
 
 [![Email](https://img.shields.io/badge/Email-1F4E79?style=flat-square&logo=gmail&logoColor=white)](mailto:thanhhuuluong11@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1F4E79?style=flat-square)](https://www.linkedin.com/in/h%E1%BB%AFu-th%C3%A0nh-l%C6%B0%C6%A1ng-1a92a7322/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1F4E79?style=flat-square&logo=huggingface&logoColor=white)](https://huggingface.co/fisherman611)
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg"><img src="assets/graph-light.svg" width="410" alt="Knowledge graph of my work, research, education and publications"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/shell-dark.svg"><img src="assets/shell-light.svg" width="410" alt="Cypher query result: AI Engineer at VinFast, researcher at DreamAI Team, focused on knowledge distillation, quantization and LLM agents"></picture>
+
 </div>
 
-## About me
+## Publications
 
-I'm an AI Engineer at **VinFast (VinGroup)** and a student researcher at **DreamAI Team**. I work on making language models smaller and more useful: **knowledge distillation**, **quantization**, **LLM agents**, and turning natural language into **Cypher, SQL and SPARQL** queries.
+- [SynID-SQL: Syntax-Invariant Distillation with Semantic Anchor for Text-to-SQL](https://openreview.net/forum?id=dEjDpTd00A), **AAAI 2027** · [code](https://github.com/fisherman611/SynID-SQL)
+- [CoA-Cypher: Chain-of-Agents for Text-to-Cypher Generation](https://openreview.net/forum?id=NxIvAk728s), **EACL 2027** · [code](https://github.com/fisherman611/CoA-Cypher)
+- [Sub-document Neural Topic Model](https://www.sciencedirect.com/science/article/abs/pii/S0950705125018003), **KBS 2025** · [code](https://github.com/fisherman611/SubNTM)
+
+## Projects
+
+<div align="center">
+
+<a href="https://github.com/fisherman611/CoA-Cypher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coa-cypher-dark.svg"><img src="assets/coa-cypher-light.svg" width="410" alt="CoA-Cypher: five LLM agents that turn questions into Cypher queries"></picture></a>
+<a href="https://github.com/fisherman611/lifemate-voice-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lifemate-dark.svg"><img src="assets/lifemate-light.svg" width="410" alt="LifeMate: offline Vietnamese voice assistant with tool calling"></picture></a>
+<a href="https://github.com/fisherman611/hotel-reviews-summarization"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hotel-reviews-dark.svg"><img src="assets/hotel-reviews-light.svg" width="410" alt="Hotel Review Summarization across six aspects"></picture></a>
+<a href="https://github.com/fisherman611/vietnamese-legal-chatbot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/legal-chatbot-dark.svg"><img src="assets/legal-chatbot-light.svg" width="410" alt="Vietnamese Legal Chatbot with hybrid search and reranking"></picture></a>
+
+</div>
+
+Also: [Handwritten Math Recognition](https://github.com/fisherman611/handwritten-mathematical-expression-recognition), handwritten expressions to LaTeX with a 53.16% expression recognition rate on CROHME.
 
 ## Experience
 
@@ -29,22 +50,6 @@ I'm an AI Engineer at **VinFast (VinGroup)** and a student researcher at **Dream
 
 **Student Researcher**, BKAI Foundation Model Lab · *Sep 2024 – Sep 2026*
 - Researched neural topic modeling, knowledge distillation and weight-only quantization.
-
-## Publications
-
-- [SynID-SQL: Syntax-Invariant Distillation with Semantic Anchor for Text-to-SQL](https://openreview.net/forum?id=dEjDpTd00A), **AAAI 2027** · [code](https://github.com/fisherman611/SynID-SQL)
-- [CoA-Cypher: Chain-of-Agents for Text-to-Cypher Generation](https://openreview.net/forum?id=NxIvAk728s), **EACL 2027** · [code](https://github.com/fisherman611/CoA-Cypher)
-- [Sub-document Neural Topic Model](https://www.sciencedirect.com/science/article/abs/pii/S0950705125018003), **KBS 2025** · [code](https://github.com/fisherman611/SubNTM)
-
-## Projects
-
-| Project | What it does |
-|:--|:--|
-| **[CoA-Cypher](https://github.com/fisherman611/CoA-Cypher)** | Five LLM agents that turn questions into Cypher queries over Neo4j, using execution feedback to fix errors |
-| **[LifeMate](https://github.com/fisherman611/lifemate-voice-agent)** | Offline Vietnamese voice assistant with tool calling, under 6B parameters. Team project for Zalo AI Challenge 2026 |
-| **[Hotel Review Summarization](https://github.com/fisherman611/hotel-reviews-summarization)** | Summaries of hotel reviews across six aspects, using QLoRA fine-tuning and semantic retrieval |
-| **[Vietnamese Legal Chatbot](https://github.com/fisherman611/vietnamese-legal-chatbot)** | RAG chatbot with hybrid search (Qdrant and BM25) and cross-encoder reranking |
-| **[Handwritten Math Recognition](https://github.com/fisherman611/handwritten-mathematical-expression-recognition)** | Handwritten expressions to LaTeX, with a 53.16% expression recognition rate on CROHME |
 
 ## Skills
 
